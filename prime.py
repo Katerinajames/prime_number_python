@@ -1,19 +1,16 @@
-#https://www.geeksforgeeks.org/python-program-to-check-whether-a-number-is-prime-or-not/
 
+number = int(input("Enter a number\n"))
 
-num = 9
 # Negative numbers, 0 and 1 are not primes
-if num > 1:
-  
-    # Iterate from 2 to n // 2
-    for i in range(2, (num//2)+1):
-      
-        # If num is divisible by any number between
-        # 2 and n / 2, it is not prime
-        if (num % i) == 0:
-            print(num, "is not a prime number")
+if number > 1:
+    # Iterate from 2 to number // 2
+    for i in range(2, (number // 2) + 1):
+        # If number is divisible by any number between
+        # 2 and number / 2, it is not prime
+        if number % i == 0:
+            print(number, "is not a prime number")
             break
     else:
-        print(num, "is a prime number")
+        print(number, "is a prime number")
 else:
-    print(num, "is not a prime number")
+    print(number, "is not a prime number")
